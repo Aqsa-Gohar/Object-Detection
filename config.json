@@ -1,0 +1,32 @@
+{
+  "theme": "flatly",
+  "last_model": "YOLO11n",
+  "language": "en",
+  "detection_history": [
+    {
+      "timestamp": "2025-08-20T02:48:37.516351",
+      "image": "C:/Users/User/OneDrive/Documents/OD pro.PNG",
+      "detections": [
+        {
+          "Class": "cat",
+          "Confidence": 0.32497039437294006,
+          "X1": 49,
+          "Y1": 1,
+          "X2": 227,
+          "Y2": 166
+        },
+        {
+          "Class": "bottle",
+          "Confidence": 0.05219455063343048,
+          "X1": 81,
+          "Y1": 213,
+          "X2": 242,
+          "Y2": 262
+        }
+      ]
+    }
+  ],
+  "recent_images": [
+    "C:/Users/User/OneDrive/Documents/OD pro.PNG"
+  ]
+}
